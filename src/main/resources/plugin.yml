@@ -1,0 +1,6 @@
+name: CannonGuard
+version: 1.0
+main: com.eduproxx.cannonguard.CannonGuard
+api-version: '1.21'
+author: EDUPROXX29
+description: Cañón de TNT crafteable con potencia y tiempo de mecha ajustables.
